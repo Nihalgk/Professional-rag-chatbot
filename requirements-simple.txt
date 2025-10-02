@@ -1,0 +1,40 @@
+# Core RAG dependencies
+llama-index
+langchain
+langchain-community
+langchain-openai
+
+# Vector database and embeddings
+faiss-cpu
+sentence-transformers
+openai
+
+# Document processing
+PyPDF2
+python-docx
+openpyxl
+beautifulsoup4
+markdown
+
+# Web framework
+streamlit
+fastapi
+uvicorn
+
+# Data processing and utilities
+pandas
+numpy
+python-dotenv
+pydantic
+tiktoken
+
+# Logging and monitoring
+loguru
+rich
+
+# Development and testing
+pytest
+pytest-cov
+black
+flake8
+mypy
